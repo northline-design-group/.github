@@ -22,10 +22,6 @@ Every engagement is led hands-on by the founder, bringing three decades in comme
 2. **Build:** Off-the-shelf where it fits, custom software where nothing on the market does the job.
 3. **Connect:** Wire the store, ERP, warehouse, point of sale, and finance together so orders, prices, inventory, and payouts agree everywhere without manual re-keying.
 
-## Approved technology partners
-
-Shopify · Google Cloud · Klaviyo · Recharge · Rivo · Discount Kit · Loop Returns
-
 ---
 
 [Website](https://www.northlinedesign.group) · [Services](https://www.northlinedesign.group/services) · [Shopify](https://www.northlinedesign.group/shopify) · [How we work](https://www.northlinedesign.group/how-we-work) · [About](https://www.northlinedesign.group/about) · [hello@northlinedesign.group](mailto:hello@northlinedesign.group)
